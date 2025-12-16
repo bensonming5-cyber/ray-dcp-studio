@@ -1,0 +1,35 @@
+############# English navigation ##############
+
+# main menu
+[[main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[main]]
+name = "About"
+url = "/about"
+weight = 2
+
+[[main]]
+name = "DCP Services"
+url = "/elements"
+weight = 3
+
+[[main]]
+name = "Blog"
+url = "/blog"
+weight = 4
+
+[[main]]
+name = "KDM & Security"
+url = "/kdm-Security"
+weight = 5
+
+[[main]]
+name = "Contact"
+url = "/contact"
+weight = 7
+
+
+
